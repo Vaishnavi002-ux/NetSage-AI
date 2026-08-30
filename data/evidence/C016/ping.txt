@@ -1,0 +1,10 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C016 — Missing route
+PC> ping 192.168.20.10
+
+Pinging 192.168.20.10:
+Request timed out.
+Request timed out.
+
+Ping statistics:
+    Packets: Sent = 2, Received = 0, Lost = 2 (100% loss)

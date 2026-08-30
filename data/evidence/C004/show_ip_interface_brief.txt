@@ -1,0 +1,8 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C004 — Inter-VLAN routing subinterface mismatch
+Router#show ip interface brief
+
+Interface              IP-Address      OK? Method Status                Protocol
+GigabitEthernet0/0     unassigned      YES unset  up                    up
+GigabitEthernet0/0.10  192.168.10.1    YES manual up                    up
+GigabitEthernet0/0.30  192.168.20.1    YES manual up                    up

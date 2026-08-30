@@ -1,0 +1,6 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C030 — SSID/security mismatch
+Router#show ip interface brief
+
+Interface              IP-Address      OK? Method Status                Protocol
+GigabitEthernet0/0     192.168.1.1     YES manual up                    up

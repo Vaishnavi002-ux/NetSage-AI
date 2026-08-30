@@ -1,0 +1,6 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C027 — NAT partial coverage (192.168.2.x not translated)
+Router#show ip nat translations
+
+Pro  Inside global      Inside local       Outside local      Outside global
+tcp  203.0.113.10:1025  192.168.1.10:1025  8.8.8.8:53        8.8.8.8:53

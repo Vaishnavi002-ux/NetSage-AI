@@ -1,0 +1,8 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C005 — Port moved to wrong VLAN
+Switch#show vlan brief
+
+VLAN Name                             Status    Ports
+---- -------------------------------- --------- -------------------------------
+1    default                          active    Fa0/1
+20   STAFF                            active    Fa0/2

@@ -1,0 +1,9 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C003 — VLAN 20 not allowed on trunk
+Switch#show vlan brief
+
+VLAN Name                             Status    Ports
+---- -------------------------------- --------- -------------------------------
+1    default                          active
+10   USERS                            active    Fa0/1
+20   SERVERS                          active    Fa0/2

@@ -1,0 +1,6 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C014 — DNS server unreachable from VLAN
+Router#show ip route
+
+C    192.168.10.0/24 is directly connected, GigabitEthernet0/0
+C    192.168.20.0/24 is directly connected, GigabitEthernet0/1

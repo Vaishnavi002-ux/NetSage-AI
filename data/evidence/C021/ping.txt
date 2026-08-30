@@ -1,0 +1,10 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C021 — ICMP blocked by ACL
+Client> ping 192.168.2.1
+
+Pinging 192.168.2.1:
+Request timed out.
+Request timed out.
+
+Ping statistics:
+    Packets: Sent = 2, Received = 0, Lost = 2 (100% loss)

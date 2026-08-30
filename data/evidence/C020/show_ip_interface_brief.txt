@@ -1,0 +1,7 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C020 — OSPF neighbor not forming
+Router#show ip interface brief
+
+Interface              IP-Address      OK? Method Status                Protocol
+GigabitEthernet0/0     192.168.1.1     YES manual up                    up
+Serial0/0/0            10.0.0.1        YES manual up                    up

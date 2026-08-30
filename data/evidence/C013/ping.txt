@@ -1,0 +1,13 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C013 — DNS resolution failure
+Client> ping 192.168.1.100
+
+Pinging 192.168.1.100:
+Reply from 192.168.1.100: bytes=32 time<1ms
+Reply from 192.168.1.100: bytes=32 time<1ms
+
+Ping statistics:
+    Packets: Sent = 2, Received = 2, Lost = 0 (0% loss)
+
+Client> ping www.server.local
+Ping request could not find host www.server.local.

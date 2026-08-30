@@ -1,0 +1,7 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C001 — Wrong VLAN assignment
+Switch#show interfaces status
+
+Port      Name       Status       Vlan       Duplex  Speed Type
+Fa0/1     PC-A       connected    10         a-full  100   10/100BaseTX
+Fa0/2     PC-B       connected    20         a-full  100   10/100BaseTX

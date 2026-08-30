@@ -1,0 +1,6 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C026 — NAT ACL mismatch
+Router#show ip nat translations
+
+Pro  Inside global      Inside local       Outside local      Outside global
+--- No translations ---

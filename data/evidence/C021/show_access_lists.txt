@@ -1,0 +1,7 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C021 — ACL blocks ICMP
+Router#show access-lists
+
+Extended IP access list 100
+    10 deny icmp any any (25 matches)
+    20 permit ip any any

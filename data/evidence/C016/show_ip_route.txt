@@ -1,0 +1,6 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C016 — Missing route to 192.168.20.0/24
+Router#show ip route
+
+C    192.168.1.0/24 is directly connected, GigabitEthernet0/0
+C    10.0.0.0/30 is directly connected, Serial0/0/0

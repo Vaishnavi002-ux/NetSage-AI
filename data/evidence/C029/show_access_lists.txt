@@ -1,0 +1,7 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C029 — Wireless ACL blocks internal services
+Router#show access-lists
+
+Extended IP access list WIRELESS_IN
+    10 deny ip 192.168.30.0 0.0.0.255 192.168.10.0 0.0.0.255
+    20 permit ip any any

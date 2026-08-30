@@ -1,0 +1,10 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C001 — Wrong VLAN assignment
+# Replace with real Packet Tracer output when available.
+Switch#show vlan brief
+
+VLAN Name                             Status    Ports
+---- -------------------------------- --------- -------------------------------
+1    default                          active    Fa0/5, Fa0/6
+10   HR                               active    Fa0/1
+20   SALES                            active    Fa0/2

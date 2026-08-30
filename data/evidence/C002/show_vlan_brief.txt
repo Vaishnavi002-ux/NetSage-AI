@@ -1,0 +1,8 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C002 — Missing VLAN 20
+Switch#show vlan brief
+
+VLAN Name                             Status    Ports
+---- -------------------------------- --------- -------------------------------
+1    default                          active    Fa0/1, Fa0/2, Fa0/3
+10   STUDENTS                         active

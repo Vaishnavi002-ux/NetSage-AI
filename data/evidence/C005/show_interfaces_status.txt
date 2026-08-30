@@ -1,0 +1,7 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C005 — Port moved to wrong VLAN
+Switch#show interfaces status
+
+Port      Name       Status       Vlan
+Fa0/1     UserPC     connected    1
+Fa0/2     Other      connected    20

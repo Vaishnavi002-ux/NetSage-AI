@@ -1,0 +1,6 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C026 — NAT ACL mismatch
+Router#show access-lists
+
+Standard IP access list NAT_ACL
+    10 permit 192.168.2.0 0.0.0.255

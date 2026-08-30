@@ -1,0 +1,9 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C004 — Inter-VLAN routing subinterface mismatch
+Switch#show vlan brief
+
+VLAN Name                             Status    Ports
+---- -------------------------------- --------- -------------------------------
+1    default                          active
+10   VLAN10                           active    Fa0/1
+20   VLAN20                           active    Fa0/2

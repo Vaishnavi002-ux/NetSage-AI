@@ -1,0 +1,7 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C024 — ACL order/direction issue
+Router#show access-lists
+
+Extended IP access list 102
+    10 deny ip 192.168.1.0 0.0.0.255 any
+    20 permit ip host 192.168.1.50 any

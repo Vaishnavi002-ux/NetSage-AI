@@ -1,0 +1,6 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C023 — Missing guest isolation ACL rule
+Router#show access-lists
+
+Extended IP access list GUEST_IN
+    10 permit ip 192.168.30.0 0.0.0.255 any

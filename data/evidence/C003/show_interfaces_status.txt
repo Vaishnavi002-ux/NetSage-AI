@@ -1,0 +1,8 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C003 — VLAN 20 not allowed on trunk
+Switch#show interfaces status
+
+Port      Name       Status       Vlan
+Fa0/1     PC1        connected    10
+Fa0/2     Server1    connected    20
+Gi0/1     Uplink     connected    trunk

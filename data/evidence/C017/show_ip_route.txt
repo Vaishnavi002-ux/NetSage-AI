@@ -1,0 +1,7 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C017 — Static route wrong next hop
+Router#show ip route
+
+C    192.168.1.0/24 is directly connected, GigabitEthernet0/0
+S    192.168.20.0/24 [1/0] via 10.0.0.3
+C    10.0.0.0/30 is directly connected, Serial0/0/0

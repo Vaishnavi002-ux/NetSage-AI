@@ -1,0 +1,6 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C013 — DNS resolution failure
+Router#show ip route
+
+C    192.168.1.0/24 is directly connected, GigabitEthernet0/0
+S*   0.0.0.0/0 [1/0] via 10.0.0.254

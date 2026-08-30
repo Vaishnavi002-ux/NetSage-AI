@@ -1,0 +1,92 @@
+[
+    {
+        "case_id": "VLAN-001",
+        "category": "vlan",
+        "title": "Incorrect VLAN Assignment",
+        "description": "PC is connected to the wrong VLAN.",
+        "expected_vlan": 10,
+        "actual_vlan": 20,
+        "expected_result": "FAIL"
+    },
+    {
+        "case_id": "VLAN-002",
+        "category": "vlan",
+        "title": "Correct VLAN Assignment",
+        "description": "PC is correctly assigned to VLAN 10.",
+        "expected_vlan": 10,
+        "actual_vlan": 10,
+        "expected_result": "PASS"
+    },
+    {
+        "case_id": "IP-001",
+        "category": "ip",
+        "title": "Incorrect IP Address",
+        "description": "The workstation has an incorrect IP address.",
+        "expected_ip": "192.168.1.10",
+        "actual_ip": "192.168.1.20",
+        "expected_result": "FAIL"
+    },
+    {
+        "case_id": "IP-002",
+        "category": "ip",
+        "title": "Correct IP Address",
+        "description": "The workstation has the correct IP address.",
+        "expected_ip": "192.168.1.10",
+        "actual_ip": "192.168.1.10",
+        "expected_result": "PASS"
+    },
+    {
+        "case_id": "INT-001",
+        "category": "interface",
+        "title": "Interface Down",
+        "description": "Switch interface is down.",
+        "expected_status": "up",
+        "actual_status": "down",
+        "expected_result": "FAIL"
+    },
+    {
+        "case_id": "OSPF-001",
+        "category": "ospf",
+        "title": "OSPF Neighbor Not Full",
+        "description": "OSPF neighbor is stuck in INIT.",
+        "expected_state": "FULL",
+        "actual_state": "INIT",
+        "expected_result": "FAIL"
+    },
+    {
+        "case_id": "ACL-001",
+        "category": "acl",
+        "title": "Incorrect ACL Action",
+        "description": "Traffic that should be denied is permitted.",
+        "expected_action": "deny",
+        "actual_action": "permit",
+        "expected_result": "FAIL"
+    },
+    {
+        "case_id": "DHCP-001",
+        "category": "dhcp",
+        "title": "DHCP Failure",
+        "description": "DHCP service is expected to be active but is inactive.",
+        "expected_status": "active",
+        "actual_status": "inactive",
+        "expected_result": "FAIL"
+    },
+    {
+        "case_id": "NAT-001",
+        "category": "nat",
+        "title": "NAT Misconfiguration",
+        "description": "NAT is expected to be enabled but is disabled.",
+        "expected_status": "enabled",
+        "actual_status": "disabled",
+        "expected_result": "FAIL"
+    },
+    {
+        "case_id": "ROUTE-001",
+        "category": "routing",
+        "title": "Incorrect Static Route",
+        "description": "Configured route does not match expected route.",
+        "expected_route": "192.168.2.0/24 via 192.168.1.1",
+        "actual_route": "192.168.2.0/24 via 192.168.1.254",
+        "expected_result": "FAIL"
+    }
+]

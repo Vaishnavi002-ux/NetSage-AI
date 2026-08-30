@@ -1,0 +1,7 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C022 — ACL blocks HTTPS
+Router#show access-lists
+
+Extended IP access list 101
+    10 deny tcp any any eq 443 (12 matches)
+    20 permit ip any any

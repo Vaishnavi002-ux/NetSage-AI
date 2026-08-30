@@ -1,0 +1,6 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C010 — DHCP wrong pool (clients get 10.0.0.x, should be 192.168.10.x)
+Router#show ip interface brief
+
+Interface              IP-Address      OK? Method Status                Protocol
+GigabitEthernet0/0     192.168.10.1    YES manual up                    up

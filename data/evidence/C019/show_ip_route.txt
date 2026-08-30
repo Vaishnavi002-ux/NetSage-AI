@@ -1,0 +1,5 @@
+# EVIDENCE STATUS: SIMULATED
+# Case: C019 — Route not in startup config (after reload, route missing)
+Router#show ip route
+
+C    192.168.1.0/24 is directly connected, GigabitEthernet0/0
